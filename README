@@ -1,10 +1,14 @@
 Zainium OS
 ==========
 
-Zainium OS is an independent Linux operating system by Zainium Dynamics. It
-is not based on any other distribution. It uses its own Linux kernel
-(linux-zainium), the musl C library, systemd as init and the COSMIC desktop.
-It runs on x86_64, it is a rolling release, and it is licensed under GPL-3.0.
+Zainium OS is a hardened, independent Linux operating system by Zainium
+Dynamics — built so that even root cannot modify the base. The base is sealed
+with fs-verity and the kernel refuses to change it, so malware, a failed
+upgrade, or untrusted code such as an AI agent cannot alter the system, and
+anything you run can be rolled back. It is not based on any other
+distribution and uses its own Linux kernel (linux-zainium), the musl C
+library, systemd as init and the COSMIC desktop. It runs on x86_64, it is a
+rolling release, and it is licensed under GPL-3.0.
 
 This repository holds the documentation that ships with the system, in
 /overlayer:
