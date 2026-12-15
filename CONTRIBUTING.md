@@ -73,5 +73,5 @@ description.
 ## Security
 
 Don't open a public issue for a security problem. Write to
-security@zainiumdynamics.tech instead, and give us time to fix it before it's
+alizain@zainiumdynamics.tech instead, and give us time to fix it before it's
 made public.
