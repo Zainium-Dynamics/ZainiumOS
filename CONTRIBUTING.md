@@ -33,6 +33,10 @@ not how it was typed. The bar is the same whether a person or a model wrote it:
   but don't exist in the version in use are the most common way these PRs break.
 - You own what you submit, whoever or whatever wrote it. If you can't explain
   why a change is correct, it isn't ready.
+- Say which tool helped, in the commit message. Add an `Assisted-by:` line that
+  names the tool (a model name is fine too), for example
+  `Assisted-by: Claude Code`. Just name it — no link. AI tools are not authors,
+  so never list one as a commit author or co-author.
 
 A PR built on dummy or hallucinated code will be sent back, so it's cheaper to
 check it yourself first.
